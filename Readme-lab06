@@ -1,0 +1,43 @@
+## Laborator 06 - Recombee: utilizatori, interactiuni si recomandari
+
+### Dataset utilizat
+
+Am utilizat catalogul existent in Recombee, care contine 1303 laptopuri din dataset-ul laptop_price.csv.
+
+### Implementare
+
+Am adaptat scriptul recombee_interactions.py pentru dataset-ul de laptopuri.
+
+Functionalitatile implementate:
+- Extragerea ID-urilor unice ale laptopurilor din fisierul CSV.
+- Generarea utilizatorilor sintetici si a utilizatorului demonstrativ demo_user.
+- Generarea interactiunilor de tip AddDetailView.
+- Crearea automata a utilizatorilor prin cascade_create=True.
+- Trimiterea interactiunilor folosind cereri Batch.
+- Obtinerea recomandarilor prin RecommendItemsToUser.
+
+### Rezultate obtinute
+
+- Numar de item-uri unice: 1303
+- Numar de utilizatori sintetici configurati: 20
+- Utilizator demonstrativ: demo_user
+- Numar total de interactiuni trimise: 153
+- Primul Batch: 100 interactiuni
+- Al doilea Batch: 53 interactiuni
+- Numar de recomandari obtinute: 5
+
+### Recomandari pentru demo_user
+
+| Item ID | Producator | Model | Pret (EUR) |
+|---|---|---|---:|
+| 16 | Apple | MacBook Pro | 1518.55 |
+| 5 | Apple | MacBook Pro | 1803.60 |
+| 807 | Lenovo | Yoga 910-13IKB | 1349.00 |
+| 249 | Lenovo | Yoga 910-13IKB | 1079.00 |
+| 46 | Apple | MacBook Pro | 1419.00 |
+
+### Verificare in Recombee Admin UI
+
+Am verificat crearea utilizatorilor in sectiunea Users si inregistrarea interactiunilor in sectiunea Interactions.
+
+Pentru utilizatorul demo_user au fost inregistrate 11 interactiuni de tip Detail View. Celelalte tipuri de interactiuni au valoarea 0, deoarece in cadrul
