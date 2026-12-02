@@ -2,25 +2,25 @@
 
 ### Dataset utilizat
 
-Am utilizat catalogul existent in Recombee, care contine 1303 laptopuri din dataset-ul laptop_price.csv.
+Am utilizat catalogul existent in Recombee, care contine 1303 laptopuri din dataset-ul `laptop_price.csv`.
 
 ### Implementare
 
-Am adaptat scriptul recombee_interactions.py pentru dataset-ul de laptopuri.
+Am adaptat scriptul `recombee_interactions.py` pentru dataset-ul de laptopuri.
 
 Functionalitatile implementate:
 - Extragerea ID-urilor unice ale laptopurilor din fisierul CSV.
-- Generarea utilizatorilor sintetici si a utilizatorului demonstrativ demo_user.
-- Generarea interactiunilor de tip AddDetailView.
-- Crearea automata a utilizatorilor prin cascade_create=True.
-- Trimiterea interactiunilor folosind cereri Batch.
-- Obtinerea recomandarilor prin RecommendItemsToUser.
+- Generarea utilizatorilor sintetici si a utilizatorului demonstrativ `demo_user`.
+- Generarea interactiunilor de tip `AddDetailView`.
+- Crearea automata a utilizatorilor prin `cascade_create=True`.
+- Trimiterea interactiunilor folosind cereri `Batch`.
+- Obtinerea recomandarilor prin `RecommendItemsToUser`.
 
 ### Rezultate obtinute
 
 - Numar de item-uri unice: 1303
 - Numar de utilizatori sintetici configurati: 20
-- Utilizator demonstrativ: demo_user
+- Utilizator demonstrativ: `demo_user`
 - Numar total de interactiuni trimise: 153
 - Primul Batch: 100 interactiuni
 - Al doilea Batch: 53 interactiuni
@@ -40,4 +40,10 @@ Functionalitatile implementate:
 
 Am verificat crearea utilizatorilor in sectiunea Users si inregistrarea interactiunilor in sectiunea Interactions.
 
-Pentru utilizatorul demo_user au fost inregistrate 11 interactiuni de tip Detail View. Celelalte tipuri de interactiuni au valoarea 0, deoarece in cadrul
+Pentru utilizatorul `demo_user` au fost inregistrate 11 interactiuni de tip Detail View. Celelalte tipuri de interactiuni au valoarea 0, deoarece in cadrul acestui laborator am utilizat doar `AddDetailView`.
+
+Interactiunile utilizatorului demonstrativ pot fi verificate accesand urmatorul link:
+
+[Recombee Admin UI - demo_user](https://admin.recombee.com/databases/universitatea-nationala-de-stiinta-si-tehnologie-politeh-dev/users?entityInteractions=true&page=1&selectedEntityId=demo_user)
+
+Scriptul a rulat fara erori, a trimis 153 de interactiuni prin doua cereri Batch si a returnat cinci recomandari pentru utilizatorul demonstrativ. Inregistrarea interactiunilor pentru acest utilizator a fost confirmata in Recombee Admin UI.
